@@ -1,0 +1,51 @@
+tist:
+  admin:
+    system-name: 屏東在地行動服務平台
+    theme: pthg
+    max-depart-level: 4
+mgov:
+  city-code: 1001300000
+  village-officer-role: 村里幹事 
+  town-officer-role: 公所承辦
+  otp-life-hour: 8
+gcm:
+  enable: true
+  api-key: AIzaSyBZHSHb7xPMFz7KtcVwBk8xTCASKz8VU0w
+spring:
+
+
+
+  jpa:
+    generate-ddl: false
+    show-sql: false
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  freemarker:
+    enabled: true
+    cache: true
+    prefix: ${tist.admin.theme}/
+    suffix: .ftl
+    settings:
+      template_exception_handler: ignore
+  jackson:
+    serialization:
+      fail-on-empty-beans: false
+      write-dates-as-timestamps: false
+  profiles:
+    active: test
+  resources:
+    cache-period: 86400
+  session:
+    store-type: none
+  http:
+    multipart:
+      max-file-size: 10Mb
+      max-request-size: 20Mb
+
+security:
+  basic:
+    enabled: false
+  
+server:
+  session:
+    cookie:
+      name: PHPSESSIONID    

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.0"
+	xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_2_0.xsd">
+	<persistence-unit name="mgov-pthg">
+	   <class>com.tist.domain.AbstractEntity</class>
+	   <class>com.tist.domain.AccessRule</class>
+	   <class>com.tist.domain.AppHelpPerson</class>
+	   <class>com.tist.domain.AppForm</class>
+	   <class>com.tist.domain.AppHelp</class>
+	   <class>com.tist.domain.Bulletin</class>
+	   <class>com.tist.domain.CountableEntity</class>
+	   <class>com.tist.domain.CountryCode</class>
+	   <class>com.tist.domain.Department</class>
+	   <class>com.tist.domain.DepartmentType</class>
+	   <class>com.tist.domain.DownloadFile</class>
+	   <class>com.tist.domain.FileAttach</class>
+	   <class>com.tist.domain.HelperAttachment</class>
+	   <class>com.tist.domain.HelperCondition</class>
+	   <class>com.tist.domain.HelperConfig</class>
+	   <class>com.tist.domain.HelperPayment</class>
+	   <class>com.tist.domain.HelperWelfare</class>
+	   <class>com.tist.domain.Hyperlink</class>
+	   <class>com.tist.domain.Movie</class>
+	   <class>com.tist.domain.Program</class>
+	   <class>com.tist.domain.Qanda</class>
+	   <class>com.tist.domain.QuestionnaireAnswer</class>
+	   <class>com.tist.domain.QuestionnaireFeedback</class>
+	   <class>com.tist.domain.QuestionnaireMain</class>
+	   <class>com.tist.domain.QuestionnaireOption</class>
+	   <class>com.tist.domain.QuestionnaireTopic</class>
+	   <class>com.tist.domain.Role</class>
+	   <class>com.tist.domain.SysConfig</class>
+	   <class>com.tist.domain.User</class>
+	   <class>com.tist.domain.MobileDevice</class>
+	</persistence-unit>
+</persistence>

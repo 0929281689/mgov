@@ -1,0 +1,47 @@
+@CHARSET "UTF-8";
+
+.required:before {
+    color: #a94442;
+    content: "\f0a9";
+    font-family: FontAwesome;
+}
+
+.no-margin{
+	margin:0 !important;
+}
+
+.fade-scale {
+	transform: scale(0);
+	opacity: 0;
+	-webkit-transition: all .25s linear;
+	-o-transition: all .25s linear;
+	transition: all .25s linear;
+}
+
+.fade-scale.in {
+	opacity: 1;
+	transform: scale(1);
+}
+
+.modal {
+	text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+	.modal:before {
+		display: inline-block;
+		vertical-align: middle;
+		content: " ";
+		height: 100%;
+	}
+}
+
+.modal-dialog {
+	display: inline-block;
+	text-align: left;
+	vertical-align: middle;
+}
+
+.nav-content{
+	display: none;
+}

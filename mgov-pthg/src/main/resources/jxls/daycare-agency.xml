@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workbook>
+	<worksheet idx="0">
+		<section startRow="0" endRow="0"></section>
+		<loop startRow="0" endRow="0" items="daycareAgencys" var="daycareAgency"
+			varType="com.tist.domain.DaycareAgency">
+			<section startRow="0" endRow="0">
+				<mapping cell="A1">daycareAgency.no</mapping>
+				<mapping cell="B1">daycareAgency.name</mapping>
+				<mapping cell="C1">daycareAgency.typeNo</mapping>
+				<mapping cell="D1">daycareAgency.propertyNo</mapping>
+				<mapping cell="E1">daycareAgency.orgId</mapping>
+				<mapping cell="F1">daycareAgency.tel</mapping>
+				<mapping cell="G1">daycareAgency.fax</mapping>
+				<mapping cell="H1">daycareAgency.conName</mapping>
+				<mapping cell="I1">daycareAgency.addr</mapping>
+			</section>
+			<loopbreakcondition>
+				<rowcheck offset="0">
+					<cellcheck offset="0"></cellcheck>
+				</rowcheck>
+			</loopbreakcondition>
+		</loop>
+	</worksheet>
+</workbook>

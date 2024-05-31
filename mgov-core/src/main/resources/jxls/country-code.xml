@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workbook>
+	<worksheet idx="0">
+		<section startRow="0" endRow="0"></section>
+		<loop startRow="0" endRow="0" items="districts" var="district"
+			varType="com.tist.bean.District">
+			<section startRow="0" endRow="0">
+				<mapping cell="A1">district.cityCode</mapping>
+				<mapping cell="B1">district.townCode</mapping>
+				<mapping cell="C1">district.villageCode</mapping>
+				<mapping cell="D1">district.cityName</mapping>
+				<mapping cell="E1">district.townName</mapping>
+				<mapping cell="F1">district.villageName</mapping>
+				<mapping cell="M1">district.townZip</mapping>
+				<mapping cell="N1">district.sort</mapping>
+			</section>
+			<loopbreakcondition>
+				<rowcheck offset="0">
+					<cellcheck offset="0"></cellcheck>
+				</rowcheck>
+			</loopbreakcondition>
+		</loop>
+	</worksheet>
+</workbook>

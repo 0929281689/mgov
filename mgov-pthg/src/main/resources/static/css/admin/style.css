@@ -1,0 +1,492 @@
+@charset "utf-8";
+/* CSS Document */
+html,body,div, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, pre, form, fieldset, input, textarea, p, blockquote, th, td, span, b, button {
+	font-family: "微軟正黑體", Arial, "Microsoft JhengHei" !important;
+}
+.fa {
+	margin: 3px 5px;
+}
+.wrapper{
+	background-image: url(../images/bg.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	background-color: #103e8a!important;
+}
+.content-wrapper{
+	background-image: url(../images/bg.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	background-color: #feec9a;
+}
+.content-header h1 {
+	color: #33BAB1;
+}
+.content-header {
+	background-color: #FFF !important;
+	padding:5px 15px 5px 15px;
+	height: 3.1em;
+}
+.content-header>.breadcrumb>li>a:hover{color:#33BAB1;}
+
+@media (max-width:991px){
+.content-header>.breadcrumb{background:#CDF1EE;}
+.navbar-nav>.user-menu>.dropdown-menu>.user-body a:hover{
+	color:#337ab7 !important;
+}
+.navbar-nav>.notifications-menu>.dropdown-menu>li.footer>a:hover,.navbar-nav>.messages-menu>.dropdown-menu>li.footer>a:hover,.navbar-nav>.tasks-menu>.dropdown-menu>li.footer>a:hover{
+	color:#337ab7 !important;
+}
+}
+@media (max-width:991px){
+.navbar-nav>.notifications-menu>.dropdown-menu>li.footer>a:hover,.navbar-nav>.messages-menu>.dropdown-menu>li.footer>a:hover,.navbar-nav>.tasks-menu>.dropdown-menu>li.footer>a:hover{
+	color: #337ab7 !important;
+}
+}
+.main-footer{
+	background-image: url(../images/footer_bg.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 155px;
+}
+.main-footer .work{
+	padding-top: 105px;
+}
+/*基本架構微調 end*/
+.nav-pills{
+	background-color: #FFF;
+}
+.nav-pills>li{
+	padding: 0px;
+}
+.nav-pills>li+li {
+  margin-left: 0px;
+}
+.nav-pills>li>a {
+	text-align: center;
+  border-radius: 0;
+  border-top:  0px solid #fff;
+  background-image: url(../images/pills_bg.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+  color: #00a99d;
+  font-size: 16px;
+  padding-top: 12px;
+  padding-bottom: 11px;
+  margin: 0px;
+}
+.nav-pills>li>a:hover, .nav-pills>li>a:focus{
+  border-radius: 0;
+  background-color: #FFF;
+	background-image: url(../images/pills_bg_hover.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	color: #00a99d;
+}
+.nav-pills>li.active>a, .nav-pills>li.active>a:hover, .nav-pills>li.active>a:focus{
+	text-align: center;
+	background-color: #FFF;
+	background-image: url(../images/pills_bg_hover.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	color: #00a99d;
+}
+.content-wrapper .content .index div {
+	text-align: center;
+	height: 230px;
+	padding-bottom: 12px;
+}
+.content-wrapper .content .index div img {
+	height: auto;
+	width: auto;
+	margin-right: auto;
+	margin-left: auto;
+}
+.content-wrapper .content .index h4 {
+	padding-top: 3px;
+	padding-bottom: 6px;
+	font-size: 17px;
+	color: #fff;
+}
+/*index.html主選單頁微調 end*/
+
+.content .nav.nav-tabs li a {
+	background-color: #00A99D;
+	color: #FFF;
+	font-size: 15px;
+}
+.content .nav.nav-tabs li a:hover {
+	color: #33cccc;
+	background-color: #FFF;
+}
+.content .nav.nav-tabs .active a {
+	color: #00a99d;
+	background-color: #FFF;
+}
+/*頁籤 end*/
+.content, .content input{
+	font-size: 16px;
+}
+.con_main {
+	background-color: #FFF;
+	/* support Safari, Chrome */
+	-webkit-border-radius: 5px;
+	/* support firefox */
+	-moz-border-radius: 5px;
+	border-radius: 5px;
+	*height : 1%; /* IE6 IE7 */
+}
+.con_main:after {
+  clear : left;
+  content : '.';
+  display : block;
+  height : 0;
+  overflow : hidden;
+}
+.con_main .table {
+	border-top-width: 2px;
+	border-bottom-width: 2px;
+	border-top-style: solid;
+	border-bottom-style: solid;
+	border-top-color: #00a99d;
+	border-bottom-color: #00a99d;
+}
+.con_main .table thead {
+	background-color: #00a99d;
+	border-right-width: 2px;
+	border-left-width: 2px;
+	border-right-style: solid;
+	border-left-style: solid;
+	border-right-color: #00a99d;
+	border-left-color: #00a99d;
+	color: #FFF;
+}
+.con_main .panel {
+    margin-bottom: 0px;
+}
+.con_main .panel-body p{
+	padding:12px; 
+}
+.btn, input, select, .checkbox .checkbox-inline, .radioBtn .radio-inline{
+	margin: 3px 3px 3px 0px;
+	vertical-align: middle;
+}
+.con_main form{
+	padding-top: 12px;
+}
+.con_main .btn-box, .con_main .modal-btn, .con_main .annex-box, .con_main .con-box{
+	padding: 6px 12px;
+	/* support Safari, Chrome */
+	-webkit-border-radius: 5px;
+	/* support firefox */
+	-moz-border-radius: 5px;
+	border-radius: 5px;
+	margin-bottom: 12px;
+}
+.con_main .modal-btn .btn{
+	margin: 0px;
+}
+.modal-content {
+    border-radius: 5px;
+}
+.form-horizontal .checkbox, .form-horizontal .radio {
+    padding-top: 0px;
+}
+.form-horizontal .checkbox-inline, .form-horizontal .radio-inline{
+    padding-top: 4px;
+}
+.form-inline label {
+    padding-top: 8px;
+}
+/*checkbox*/
+.checkbox label {
+	border: 1px solid #CCC;
+	padding: 4px 8px 5px 8px;
+	-webkit-border-radius: 4px;
+	border-radius: 4px;
+	color: #30AFA6;
+	font-weight: bold;
+	background-color: #f6f6f6;
+	margin-top: 3px;
+	margin-bottom: 6px;
+	margin-right: 6px;
+}
+.checkbox label:hover {
+	background-color: #FFFFFF;
+}
+input[type="checkbox"] {
+	position: absolute;
+	clip: rect(0,0,0,0);
+}
+input[type="checkbox"] + label::before {
+	content: '\a0';
+	display: inline-block;
+	vertical-align: .1em;
+	width: 16px;
+	height: 16px;
+	margin-right: 0.2em;
+	border-radius: .2em;
+	text-indent: .15em;
+	line-height: .65;
+	border: 1px solid #c6c6c6;
+	background-color: #CCCCCC;
+}
+
+input[type="checkbox"]:checked + label::before {
+	content: '\2713';
+	background-color: #33BAB1;
+	border: 1px solid #30AFA6;
+	color: #FFF;
+}
+input[type="checkbox"]:disabled + label::before {
+	box-shadow: none;
+	cursor: not-allowed;
+	background-color: #999;
+	border: 1px solid #999;
+	color: #666;
+}
+
+/*checkbox end*/
+/*radio*/
+.radioBtn label {
+	border: 1px solid #CCC;
+	padding: 4px 8px 5px 8px;
+	-webkit-border-radius: 4px;
+	border-radius: 4px;
+	color: #30AFA6;
+	font-weight: bold;
+	background-color: #f6f6f6;
+}
+.radioBtn label:hover {
+	background-color: #FFFFFF;
+}
+input[type="radio"] {
+	position: absolute;
+	clip: rect(0,0,0,0);
+}
+input[type="radio"] + label::before {
+	content: '\a0';
+	display: inline-block;
+	vertical-align: 0em;
+	width: 18px;
+	height: 18px;
+	border-radius: 16px;
+	line-height: .95;
+	border: 1px solid #c6c6c6;
+	background-color: #CCCCCC;
+	margin-right: 0.2em;
+	margin-top: 0.2em;
+}
+
+input[type="radio"]:checked + label::before {
+	content: '●';
+	background-color: #33BAB1;
+	border: 1px solid #30AFA6;
+	color: #FFF;
+	text-align: center;
+}
+input[type="radio"]:disabled + label::before {
+	box-shadow: none;
+	cursor: not-allowed;
+	background-color: #999;
+	border: 1px solid #999;
+	color: #666;
+}
+/*radio end*/
+/*select*/
+.selectBtn select {
+	border: 1px solid #CCC;
+	-webkit-border-radius: 4px;
+	border-radius: 4px;
+	color: #30AFA6;
+	font-weight: bold;
+	background-color: #f6f6f6;
+	padding: 4px 8px 5px 8px;
+	line-height: 20px;
+}
+/*select end*/
+/*二選一*/
+.switchBox .btn-primary.active.focus, .switchBox .btn-primary.active:focus, .switchBox .btn-primary.active:hover,
+ .switchBox .btn-primary:active.focus, .switchBox .btn-primary:active:focus, .switchBox .btn-primary:active:hover,
+  .switchBox .open>.dropdown-toggle.btn-primary.focus, .switchBox .open>.dropdown-toggle.btn-primary:focus,
+   .switchBox .open>.dropdown-toggle.btn-primary:hover {
+    color: #fff;
+    background-color: #30AFA6!important;
+    border-color: #30AFA6!important;
+}
+.switchBox .btn-primary.active,.switchBox .btn-primary:active, .open>.dropdown-toggle.btn-primary {
+    color: #fff;
+    background-color: #30AFA6!important;
+    border-color: #30AFA6!important;
+}
+.switchBox .btn-primary {
+    background-color: #f6f6f6!important;
+    border-color: #CCC!important;
+	color: #30AFA6 ;
+}
+.switchBox .btn-primary:hover {
+  background-color: #ffffff!important;
+  border-color: #CCC!important;
+	color: #30AFA6 ;
+}
+.switchBox .btn{
+	margin-right: 0px!important;
+}
+/*二選一 end*/
+/*內頁元素微調 end*/
+
+/*登入頁*/
+.login-page{
+	background-image: url(../images/bg.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	background-color: #103e8a;
+}
+.login-box-body{
+	border-radius: 5px;
+}
+.login-logo p{
+	color: #fff;
+	font-size: 24px;
+}
+.has-feedback label {
+  font-size: 16px;
+  color: #30AFA6 ;
+}
+.login-footer{
+	background-image: url(../images/footer_bg.png);
+	background-repeat: no-repeat;
+	background-position: center top;
+	height: 155px;
+}
+.login-footer p{
+	padding-top: 120px;
+}
+/*登入頁 end*/
+.mold-menu .col-xs-12{
+	text-align: center;
+	padding: 15px 0px;
+}
+.mold-menu .col-xs-12 img{
+	margin-right: auto;
+	margin-left: auto;
+}
+
+.satisfaction .btn-warning.active.focus, .satisfaction .btn-warning.active:focus, .satisfaction .btn-warning.active:hover,
+.satisfaction .btn-warning:active.focus, .satisfaction .btn-warning:active:focus, .satisfaction .btn-warning:active:hover,
+.satisfaction .open>.dropdown-toggle.btn-warning.focus, .satisfaction .open>.dropdown-toggle.btn-warning:focus,
+.satisfaction .open>.dropdown-toggle.btn-warning:hover {
+	color: #c12e23;
+	background-color: #FFFFFF;
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 10px;
+	border-left-width: 0px;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-bottom-color: #c12e23;
+
+}
+.satisfaction .btn-warning.active, .satisfaction .btn-warning:active, .satisfaction .open>.dropdown-toggle.btn-warning {
+	color: #c12e23;
+	background-color: #FFFFFF;
+	border-color: #fff;
+	border-bottom: 0px solid ;
+	height: 180px;
+	max-height: 180px;
+	box-shadow: none;
+}
+.satisfaction .btn-warning{
+  color: #333;
+  background-color: #FFFFFF;
+  border-color: #fff;
+  border-bottom: 0px solid ;
+  padding-top: 130px;
+
+}
+.satisfaction .option1{
+	background-image: url(../images/face1.svg);
+	background-size: 100px;
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	border-bottom: 10px solid #fff;
+
+}
+.satisfaction .option2{
+	background-image: url(../images/face2.svg);
+	background-size: 100px;
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	border-bottom: 10px solid #fff;
+}
+.satisfaction .option3{
+  background-image: url(../images/face3.svg);
+  background-size: 100px;
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	border-bottom: 10px solid #fff;
+}
+.satisfaction .option4{
+  background-image: url(../images/face4.svg);
+  background-size: 100px;
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	border-bottom: 10px solid #fff;
+}
+.satisfaction .option5{
+  background-image: url(../images/face5.svg);
+  background-size: 100px;
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	border-bottom: 10px solid #fff;
+}
+.satisfaction .option1.active, .option1:active, .open>.dropdown-toggle .option1 {
+	background-image: url(../images/face1R.svg);
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	height: 180px;
+	border-bottom: 10px solid #c12e23;
+}
+.satisfaction .option2.active, .option2:active, .open>.dropdown-toggle .option2 {
+	background-image: url(../images/face2R.svg);
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	height: 180px;
+	border-bottom: 10px solid #c12e23;
+}
+.satisfaction .option3.active, .option3:active, .open>.dropdown-toggle .option3 {
+	background-image: url(../images/face3R.svg);
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	height: 180px;
+	border-bottom: 10px solid #c12e23;
+}
+.satisfaction .option4.active, .option4:active, .open>.dropdown-toggle .option4 {
+	background-image: url(../images/face4R.svg);
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	height: 180px;
+	border-bottom: 10px solid #c12e23;
+}
+.satisfaction .option5.active, .option5:active, .open>.dropdown-toggle .option5 {
+	background-image: url(../images/face5R.svg);
+	background-repeat: no-repeat;
+	background-position: center 20px;
+	height: 180px;
+	border-bottom: 10px solid #c12e23;
+}
+@media (max-width:992px){
+.satisfaction {
+	width: 100%;
+}
+}
+@media (max-width:767px){
+.satisfaction .btn-warning {
+	width: 100%;
+}
+.satisfaction .btn-warning.active, .btn-warning:active, .open>.dropdown-toggle.btn-warning {
+	width: 100%;
+}
+}
+

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workbook>
+	<worksheet idx="0">
+		<section startRow="0" endRow="0"></section>
+		<loop startRow="0" endRow="0" items="configs" var="config"
+			varType="com.tist.bean.GovConfig">
+			<section startRow="0" endRow="0">
+				<mapping cell="A1">config.mainDescription</mapping>
+				<mapping cell="B1">config.projectCode</mapping>
+				<mapping cell="C1">config.sysCode</mapping>
+				<mapping cell="D1">config.mainCode</mapping>
+				<mapping cell="E1">config.subCode</mapping>
+				<mapping cell="F1">config.subDescription</mapping>
+				<mapping cell="G1">config.sortCode</mapping>
+			</section>
+			<loopbreakcondition>
+				<rowcheck offset="0">
+					<cellcheck offset="0"></cellcheck>
+				</rowcheck>
+			</loopbreakcondition>
+		</loop>
+	</worksheet>
+</workbook>

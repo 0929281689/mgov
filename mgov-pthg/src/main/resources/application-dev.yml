@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    type: com.zaxxer.hikari.HikariDataSource
+    jdbc-url: jdbc:postgresql://192.168.18.130:5432/pthglfms
+    driver-class-name: org.postgresql.Driver
+    username: tist
+    password: tist24231451_001
+    maximum-pool-size: 10
+      
+  jpa:
+    generate-ddl: true
+    show-sql: true
+    
+  freemarker:
+    cache: false
+    
+  mail:
+    host: 192.168.1.2
+    port: 25
+        
+tist:
+  admin:
+    mail-from: online@tist.com.tw
+    upload: D:\upload
+  ws:
+    socs:
+      address: http://lcas.tist.com.tw/lcas_service/services/SocsLocal
+    nap:
+      address: http://nap.tist.com.tw/service/NapService
